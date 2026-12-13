@@ -45,4 +45,6 @@ faq:
       beton, papír a uzavřené tlakové nádoby.
   - faq_question: Vykupujete jízdní kola s pláštěm?
     faq_answer: Vykupujeme jen čisté železo a barevné kovy.
+  - faq_question: Vykupujete autobaterie?
+    faq_answer: Ne, autobaterie nevykupujeme.
 ---
